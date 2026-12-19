@@ -8,7 +8,7 @@ namespace Magicalizer.IntegrationTests.Catalog;
 
 /// <summary>
 /// The inclusions of related objects of the standard API on a known data set (see <see cref="CatalogTestsFactory"/>):
-/// references, collections and nested ones.
+/// references, collections, and nested ones.
 /// </summary>
 public class InclusionTests : IntegrationTest<CatalogTestsFactory>
 {

@@ -1,0 +1,40 @@
+﻿{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Dmitry Sikorsky",
+  "classifications": [ "Web", "API", "Magicalizer" ],
+  "identity": "Magicalizer.App",
+  "name": "Magicalizer app",
+  "description": "A REST API web application on Magicalizer: the categories and the products with filtering, sorting, paging, inclusion, validation, and OpenAPI.",
+  "shortName": "magicalizer",
+  "tags": {
+    "language": "C#",
+    "type": "solution"
+  },
+  "sourceName": "MagicalizerApp",
+  "preferNameDirectory": true,
+  "symbols": {
+    "HttpPort": {
+      "type": "generated",
+      "generator": "port",
+      "parameters": { "low": 5000, "high": 5300 },
+      "replaces": "5100"
+    },
+    "HttpsPort": {
+      "type": "generated",
+      "generator": "port",
+      "parameters": { "low": 7000, "high": 7300 },
+      "replaces": "7100"
+    }
+  },
+  "sources": [
+    {
+      "modifiers": [
+        { "exclude": [ "**/*.db", "**/*.db-shm", "**/*.db-wal" ] }
+      ]
+    }
+  ],
+  "primaryOutputs": [
+    { "path": "MagicalizerApp/MagicalizerApp.csproj" }
+  ],
+  "postActions": []
+}

@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The version and the package metadata are the ones of the libraries, so the template is published with them. -->
+  <Import Project="..\..\src\Directory.Build.props" />
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <PackageId>Magicalizer.Templates</PackageId>
+    <Title>Magicalizer templates</Title>
+    <Description>The template of a Magicalizer app (dotnet new magicalizer): a REST API web application with the categories and the products.</Description>
+    <PackageTags>magicalizer;rest;api;template</PackageTags>
+    <PackageType>Template</PackageType>
+    <IncludeContentInPack>true</IncludeContentInPack>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <IncludeSymbols>false</IncludeSymbols>
+    <SuppressDependenciesWhenPacking>true</SuppressDependenciesWhenPacking>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <!-- The template has the files the packages usually exclude (e.g. ".template.config" and ".gitignore"). -->
+    <NoDefaultExcludes>true</NoDefaultExcludes>
+    <NoWarn>$(NoWarn);NU5128</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="content\**" Exclude="content\**\bin\**;content\**\obj\**;content\**\*.db*" PackagePath="content\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <!-- The template references the package of the same version, so it's checked before the package is created. -->
+  <Target Name="CheckMagicalizerVersion" BeforeTargets="GenerateNuspec">
+    <Error Condition="!$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)content\Magicalizer.App\MagicalizerApp\MagicalizerApp.csproj').Contains('Version=&quot;$(Version)&quot;'))" Text="The template must reference the Magicalizer package of version $(Version)." />
+  </Target>
+
+</Project>

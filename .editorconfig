@@ -13,7 +13,7 @@ indent_style = space
 insert_final_newline = true
 trim_trailing_whitespace = true
 
-# Git, EditorConfig and REUSE files are plain UTF-8, without BOM.
+# Git, EditorConfig, and REUSE files are plain UTF-8, without BOM.
 [{.editorconfig,.gitattributes,.gitignore,REUSE.toml}]
 charset = utf-8
 

@@ -40,7 +40,7 @@ public class QueryStringTests : IntegrationTest<CatalogTestsFactory>
   [Fact]
   public async Task QueryString_SeveralErrors_AreReturnedTogether()
   {
-    // The errors of the names, values, sortings, inclusions and paging are collected before the action is executed.
+    // The errors of the names, values, sortings, inclusions, and paging are collected before the action is executed.
     await AssertValidationErrorsAsync(await this.Anonymous.GetAsync("/api/products?naem.contains=a&price.from=abc&sort=nope&include=nope&offset=-1&limit=abc"), "naem.contains", "price.from", "sort", "include", "offset", "limit");
   }
 

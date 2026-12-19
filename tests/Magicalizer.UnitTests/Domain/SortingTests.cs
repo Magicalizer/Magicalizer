@@ -6,7 +6,7 @@ using Magicalizer.Domain;
 namespace Magicalizer.UnitTests.Domain;
 
 /// <summary>
-/// The sortings of the models: the parsing of the query values, the constructor and the builder.
+/// The sortings of the models: the parsing of the query values, the constructor, and the builder.
 /// </summary>
 public class SortingTests
 {

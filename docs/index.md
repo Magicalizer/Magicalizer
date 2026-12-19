@@ -4,13 +4,25 @@ Magicalizer creates a fully featured REST API ASP.NET Core web application from 
 CRUD, filtering, sorting, paging, inclusion, validation, authorization, and OpenAPI. You write the classes, not the
 plumbing.
 
+## Quick start
+
+With the .NET 10 SDK installed, create and run a sample API with SQLite and OpenAPI.
+
 ```console
-dotnet add package Magicalizer
+dotnet new install Magicalizer.Templates
+dotnet new magicalizer -o MyApi
+cd MyApi/MyApi
+dotnet run
 ```
 
-## Where to start
+On first run, the app creates the database and adds sample categories and products. Append
+`/v1/products?category.name.equals=Pizza` to the URL printed in the console and open it in your browser.
+You should see three pizzas. The OpenAPI document is at `/openapi/v1.json`.
 
-- **New to Magicalizer?** Read [What is Magicalizer](guide/introduction/what-is-magicalizer.md), then build
+## Next steps
+
+- **Adding Magicalizer to an existing app?** Follow the [installation guide](guide/getting-started/installation.md).
+- **Want to build from scratch?** Read [What is Magicalizer](guide/introduction/what-is-magicalizer.md), then build
   [your first API](guide/getting-started/your-first-api.md) step by step.
 - **Calling a Magicalizer API?** The [HTTP API](guide/http-api/endpoints.md) section describes the endpoints, filtering,
   sorting, paging, inclusion, and errors.

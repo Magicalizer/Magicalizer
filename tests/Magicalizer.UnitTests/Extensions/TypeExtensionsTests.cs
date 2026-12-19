@@ -12,8 +12,8 @@ using Magicalizer.UnitTests.Domain;
 namespace Magicalizer.UnitTests.Extensions;
 
 /// <summary>
-/// The search of the implementations and the type arguments of the generic interfaces (the DTOs, the models and the
-/// entities are found this way), and the reflection of the properties, collections and filters.
+/// The search of the implementations and the type arguments of the generic interfaces (the DTOs, the models, and the
+/// entities are found this way), and the reflection of the properties, collections, and filters.
 /// </summary>
 public class TypeExtensionsTests
 {

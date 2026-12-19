@@ -15,12 +15,12 @@ namespace Magicalizer.Api.Controllers;
 ///   <item>
 ///     The requests are validated before the actions: the errors of the query parameter names
 ///     (<see cref="QueryStringValidationFilterAttribute"/>), their values (e.g. the property paths of the sortings and
-///     inclusions are checked while they are bound) and the DTOs
+///     inclusions are checked while they are bound), and the DTOs
 ///     (<see cref="FluentValidationFilterAttribute"/>) are collected, and <see cref="ApiControllerAttribute"/> returns
 ///     400 Bad Request with all of them.
 ///   </item>
 ///   <item>
-///     The exceptions of the services are converted to 400, 404 or 409 responses
+///     The exceptions of the services are converted to 400, 404, or 409 responses
 ///     (<see cref="ModelExceptionFilterAttribute"/>).
 ///   </item>
 /// </list>

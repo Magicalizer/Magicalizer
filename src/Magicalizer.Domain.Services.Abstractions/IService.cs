@@ -7,7 +7,7 @@ using Magicalizer.Filters.Abstractions;
 namespace Magicalizer.Domain.Services.Abstractions;
 
 /// <summary>
-/// Service of models: gets them with filtering, sorting, paging and inclusions, creates and edits them.
+/// Service of models: gets them with filtering, sorting, paging, and inclusions, creates and edits them.
 /// </summary>
 /// <typeparam name="TModel">Model type.</typeparam>
 /// <typeparam name="TFilter">Filter type.</typeparam>

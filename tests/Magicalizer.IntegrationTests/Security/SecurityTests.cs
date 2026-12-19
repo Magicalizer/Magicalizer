@@ -9,7 +9,7 @@ using Microsoft.EntityFrameworkCore;
 namespace Magicalizer.IntegrationTests.Security;
 
 /// <summary>
-/// The authentication and authorization rules of the DTOs, the supported HTTP methods and the query prefilters.
+/// The authentication and authorization rules of the DTOs, the supported HTTP methods, and the query prefilters.
 /// </summary>
 public class SecurityTests : IntegrationTest
 {

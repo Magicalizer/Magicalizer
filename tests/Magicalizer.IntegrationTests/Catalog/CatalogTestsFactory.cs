@@ -40,8 +40,8 @@ public class CatalogTestsFactory : MagicalizerFactory, IAsyncLifetime
     //  5  Vegan       2026-01-06 06:00
     //  6  Regular     -
     // The photos are named after their products: margherita-1.jpg, margherita-2.jpg, pepperoni-1.jpg, borscht-1.png
-    // (the only PNG one) and yesterdays-soup-1.jpg. The categories are Pizza ("Italian"), Soups and Напої ("drinks" in
-    // Ukrainian, without products).
+    // (the only PNG one), and yesterdays-soup-1.jpg. The categories are Pizza ("Italian"), Soups, and Напої ("drinks"
+    // in Ukrainian, without products).
     CategoryEntity pizza = new CategoryEntity { Name = "Pizza", Description = "Italian" };
     CategoryEntity soups = new CategoryEntity { Name = "Soups" };
     CategoryEntity drinks = new CategoryEntity { Name = "Напої" };

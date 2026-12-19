@@ -20,4 +20,8 @@
     <Project Path="tests/Magicalizer.UnitTests/Magicalizer.UnitTests.csproj" />
     <Project Path="tests/Magicalizer.IntegrationTests/Magicalizer.IntegrationTests.csproj" />
   </Folder>
+  <Folder Name="/Templates/">
+    <File Path="templates/Magicalizer.Templates/README.md" />
+    <Project Path="templates/Magicalizer.Templates/Magicalizer.Templates.csproj" />
+  </Folder>
 </Solution>

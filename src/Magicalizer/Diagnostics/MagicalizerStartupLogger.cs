@@ -13,7 +13,7 @@ namespace Magicalizer.Diagnostics;
 
 /// <summary>
 /// Logs events collected while Magicalizer was being configured and describes the resulting controllers of the
-/// magicalized DTOs (their routes, HTTP methods and authorization rules) when the app starts.
+/// magicalized DTOs (their routes, HTTP methods, and authorization rules) when the app starts.
 /// </summary>
 internal sealed class MagicalizerStartupLogger : IHostedService
 {

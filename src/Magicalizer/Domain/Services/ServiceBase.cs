@@ -23,7 +23,7 @@ using ValueGenerated = Microsoft.EntityFrameworkCore.Metadata.ValueGenerated;
 namespace Magicalizer.Domain.Services;
 
 /// <summary>
-/// Base of model services: gets models with filtering, sorting, paging and inclusions, creates, edits and deletes
+/// Base of model services: gets models with filtering, sorting, paging, and inclusions, creates, edits, and deletes
 /// them.
 /// </summary>
 /// <typeparam name="TEntity">Entity type.</typeparam>

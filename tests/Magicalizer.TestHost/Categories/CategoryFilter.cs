@@ -27,7 +27,7 @@ public class CategoryFilter : IFilter
   public StringFilter? Description { get; set; }
 
   /// <summary>
-  /// Filters by products (any, none, empty or not empty).
+  /// Filters by products (any, none, empty, or not empty).
   /// </summary>
   public EnumerableFilter<ProductFilter>? Products { get; set; }
 }

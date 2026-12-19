@@ -5,7 +5,7 @@ namespace Magicalizer.Filters.Abstractions;
 
 /// <summary>
 /// Base of the filters of value properties that are ordered (e.g. <see cref="IntegerFilter"/>): the null, equality,
-/// range and list conditions. Only the conditions that are set are applied.
+/// range, and list conditions. Only the conditions that are set are applied.
 /// </summary>
 /// <typeparam name="T">Value type.</typeparam>
 public abstract class ComparableFilterBase<T> : EquatableFilterBase<T> where T : struct, IComparable<T>

@@ -107,7 +107,7 @@ public static class FilteringQueryableExtensions
     return right == null ? left : Expression.AndAlso(left, right);
   }
 
-  // Builds the expression of a condition of a value filter (e.g. Equals, From or Contains) on the property, or returns
+  // Builds the expression of a condition of a value filter (e.g. Equals, From, or Contains) on the property, or returns
   // null if the condition is unknown.
   private static Expression? BuildConditionExpression(Expression propertyExpression, string conditionName, object value)
   {

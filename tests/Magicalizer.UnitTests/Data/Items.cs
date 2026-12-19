@@ -4,7 +4,7 @@
 namespace Magicalizer.UnitTests.Data;
 
 /// <summary>
-/// Test items: 1-3 with the numbers equal to their IDs, the groups and the children.
+/// Test items: 1-3 with the numbers equal to their IDs, the groups, and the children.
 /// </summary>
 public static class Items
 {

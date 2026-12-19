@@ -8,7 +8,7 @@ namespace Magicalizer.IntegrationTests.OpenApi;
 
 /// <summary>
 /// The description of the magicalized controllers in the OpenAPI document: the query parameters as they are passed,
-/// the supported methods and the hidden DTOs.
+/// the supported methods, and the hidden DTOs.
 /// </summary>
 public class OpenApiTests : IntegrationTest
 {

@@ -74,12 +74,12 @@ public class ProductFilter : IFilter
   public DateTimeOffsetFilter? Updated { get; set; }
 
   /// <summary>
-  /// Filters by photos (any, none, empty or not empty).
+  /// Filters by photos (any, none, empty, or not empty).
   /// </summary>
   public EnumerableFilter<PhotoFilter>? Photos { get; set; }
 
   /// <summary>
-  /// Filters by tags (any, none, empty or not empty).
+  /// Filters by tags (any, none, empty, or not empty).
   /// </summary>
   public EnumerableFilter<ProductTagFilter>? Tags { get; set; }
 

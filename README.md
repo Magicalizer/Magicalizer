@@ -15,6 +15,21 @@ While Magicalizer handles the heavy lifting, you can still replace any default i
 create a custom service for a model, it replaces the default one, and the same applies to the controllers. It doesn’t
 matter where you place your classes: they are discovered automatically.
 
+## Quick Start
+
+With the .NET 10 SDK installed, create and run a sample API with SQLite and OpenAPI.
+
+```
+dotnet new install Magicalizer.Templates
+dotnet new magicalizer -o MyApi
+cd MyApi/MyApi
+dotnet run
+```
+
+On first run, the app creates the database and adds sample categories and products. Append
+`/v1/products?category.name.equals=Pizza` to the URL printed in the console and open it in your browser.
+You should see three pizzas. The OpenAPI document is at `/openapi/v1.json`.
+
 ## Features
 
 * **Standard REST API** for each DTO marked with `[Magicalized]`: GET (a list and by the primary key), POST, PUT,
@@ -54,10 +69,11 @@ The library is split by the layers, so each project depends only on the abstract
 | `Magicalizer.Data.Entities.Abstractions` | `IEntity` | Entities |
 | `Magicalizer.Filters.Abstractions` | `IFilter` and the filters of the values and collections | Filters |
 | `Magicalizer.Validators.Abstractions` | `RuleSetName` | Validators |
+| `Magicalizer.Templates` | The template of a new application (`dotnet new magicalizer`) | New applications |
 
-## Quick Start
+## Manual setup
 
-To start using Magicalizer:
+To add Magicalizer to an existing application (or to make the same one from scratch):
 
 * Create an empty web application.
 * Add a dependency on Magicalizer.

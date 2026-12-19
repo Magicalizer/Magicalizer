@@ -18,9 +18,9 @@ namespace Magicalizer.Api.Controllers;
 
 /// <summary>
 /// Base of the magicalized controllers. Contains the actions that don't depend on the primary key (getting a list,
-/// creating and updating) and shared logic of the ones that do. Actions by the primary key are declared in the derived
+/// creating, and updating) and shared logic of the ones that do. Actions by the primary key are declared in the derived
 /// controllers, which differ only in the number of primary key properties. When the app starts, the conventions of
-/// Magicalizer set the route, the supported HTTP methods and the settings of the API description (by
+/// Magicalizer set the route, the supported HTTP methods, and the settings of the API description (by
 /// <see cref="MagicalizedAttribute"/> of the DTO), the authorization (by <see cref="AuthenticatedOnlyAttribute"/> and
 /// <see cref="AuthorizedOnlyAttribute"/>) and the maximum limit (<see cref="MagicalizerOptions.MaxLimit"/>) of these
 /// controllers and of the custom ones derived from them.

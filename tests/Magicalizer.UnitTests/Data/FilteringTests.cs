@@ -10,7 +10,7 @@ namespace Magicalizer.UnitTests.Data;
 
 /// <summary>
 /// The filters applied to a query in memory (see <see cref="Items"/>): the conditions of all the value filters, the
-/// nested objects and the collections.
+/// nested objects, and the collections.
 /// </summary>
 public class FilteringTests
 {

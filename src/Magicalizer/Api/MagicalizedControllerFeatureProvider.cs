@@ -55,8 +55,8 @@ internal class MagicalizedControllerFeatureProvider : IApplicationFeatureProvide
     }
   }
 
-  // Gets the magicalized controller type of the DTO, or null if the DTO, its model or entity isn't set up properly (the
-  // reason is reported to the diagnostics).
+  // Gets the magicalized controller type of the DTO, or null if the DTO, its model, or entity isn't set up properly
+  // (the reason is reported to the diagnostics).
   private Type? GetControllerType(Type dtoType)
   {
     Type? modelType = dtoType.GetGenericInterfaceTypeArgument(typeof(IDto<>), typeof(IModel));

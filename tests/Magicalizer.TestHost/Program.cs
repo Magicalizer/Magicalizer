@@ -9,7 +9,7 @@ using Magicalizer.TestHost.Products;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.EntityFrameworkCore;
 
-// The host of the integration tests: an app with the test entities on SQLite, PostgreSQL or SQL Server. The tests set
+// The host of the integration tests: an app with the test entities on SQLite, PostgreSQL, or SQL Server. The tests set
 // the provider and the connection string (see MagicalizerFactory).
 WebApplicationBuilder builder = WebApplication.CreateBuilder(args);
 string provider = builder.Configuration["Database:Provider"] ?? "Sqlite";

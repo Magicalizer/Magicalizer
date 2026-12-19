@@ -5,7 +5,7 @@ namespace Magicalizer.Filters.Abstractions;
 
 /// <summary>
 /// Base of the filters of value properties that are compared for equality only (e.g. <see cref="GuidFilter"/>): the
-/// null, equality and list conditions. Only the conditions that are set are applied.
+/// null, equality, and list conditions. Only the conditions that are set are applied.
 /// </summary>
 /// <typeparam name="T">Value type.</typeparam>
 public abstract class EquatableFilterBase<T> : ValueFilterBase<T> where T : struct

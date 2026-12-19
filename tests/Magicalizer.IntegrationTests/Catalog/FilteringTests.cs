@@ -7,7 +7,7 @@ namespace Magicalizer.IntegrationTests.Catalog;
 
 /// <summary>
 /// The filters of the standard API on a known data set (see <see cref="CatalogTestsFactory"/>): the value conditions,
-/// the nested objects and both forms of the collection conditions.
+/// the nested objects, and both forms of the collection conditions.
 /// </summary>
 public class FilteringTests : IntegrationTest<CatalogTestsFactory>
 {
