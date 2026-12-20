@@ -17,7 +17,7 @@ matter where you place your classes: they are discovered automatically.
 
 ## Quick Start
 
-With the .NET 10 SDK installed, create and run a sample API with SQLite and OpenAPI.
+With the .NET 11 SDK installed, create and run a sample API with SQLite and OpenAPI.
 
 ```
 dotnet new install Magicalizer.Templates

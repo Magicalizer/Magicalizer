@@ -11,7 +11,7 @@ A test project (xUnit v3 here) that references the web application:
 
 [!code-xml[](../../samples/Recipes.Tests/Recipes.Tests.csproj)]
 
-The `Program` class of a web application with the top-level statements is public in .NET 10, so the tests reach it
+The `Program` class of a web application with the top-level statements is public in .NET 11, so the tests reach it
 without `public partial class Program`.
 
 ## The factory
@@ -45,7 +45,7 @@ dotnet test
 ```
 
 ```text
-Passed!  - Failed:     0, Passed:     3, Skipped:     0, Total:     3, Duration: 1 s - Recipes.Tests.dll (net10.0)
+Passed!  - Failed:     0, Passed:     3, Skipped:     0, Total:     3, Duration: 1 s - Recipes.Tests.dll (net11.0)
 ```
 
 ## Other databases

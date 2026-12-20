@@ -5,8 +5,8 @@ methods in its `Program` class.
 
 ## Requirements
 
-- .NET 10 and an ASP.NET Core web application (an empty one is enough).
-- Entity Framework Core 10 with the provider of your database: SQLite, PostgreSQL, SQL Server, or any other one.
+- .NET 11 and an ASP.NET Core web application (an empty one is enough).
+- Entity Framework Core 11 with the provider of your database: SQLite, PostgreSQL, SQL Server, or any other one.
 
 FluentValidation, which validates the DTOs and the models, comes with Magicalizer, so you don’t add it yourself. See
 [Requirements](../introduction/requirements.md) for the details.

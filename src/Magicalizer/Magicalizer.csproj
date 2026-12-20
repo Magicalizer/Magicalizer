@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <Description>Creates a fully featured REST API ASP.NET Core web application from the DTO, model and entity classes: CRUD, filtering, sorting, paging, inclusion, validation, authorization and OpenAPI.</Description>
   </PropertyGroup>
 

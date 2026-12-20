@@ -25,7 +25,7 @@ Check the [FAQ](../troubleshooting/faq.md) first: many problems are the setup.
 
 ## Building and testing
 
-You need the .NET 10 SDK.
+You need the .NET 11 SDK.
 
 ```console
 dotnet build Magicalizer.slnx

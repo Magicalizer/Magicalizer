@@ -4,9 +4,9 @@
 
 | | Version | Notes |
 |---|---|---|
-| .NET | 10 | `Magicalizer` targets `net10.0` and uses the shared framework of ASP.NET Core 10 |
-| ASP.NET Core | 10 | A web application; an empty one (`dotnet new web`) is enough |
-| Entity Framework Core | 10 | With the provider of your database |
+| .NET | 11 | `Magicalizer` targets `net11.0` and uses the shared framework of ASP.NET Core 11 |
+| ASP.NET Core | 11 | A web application; an empty one (`dotnet new web`) is enough |
+| Entity Framework Core | 11 | With the provider of your database |
 
 The abstraction packages (`Magicalizer.*.Abstractions`) target .NET Standard 2.0, so the projects of the entities,
 models, DTOs, and filters can target any framework that supports it (see [Packages and layers](packages-and-layers.md)).
@@ -32,8 +32,8 @@ The entities need a primary key of one, two, or three properties (see [Entities]
 | Package | What for |
 |---|---|
 | `FluentValidation`, `FluentValidation.DependencyInjectionExtensions` 12 | The validation of the DTOs and the models |
-| `Microsoft.EntityFrameworkCore` 10 | The queries (the provider is yours) |
-| `Microsoft.AspNetCore.JsonPatch.SystemTextJson` 10 | `PATCH` by JSON Patch with System.Text.Json |
+| `Microsoft.EntityFrameworkCore` 11 | The queries (the provider is yours) |
+| `Microsoft.AspNetCore.JsonPatch.SystemTextJson` 11 | `PATCH` by JSON Patch with System.Text.Json |
 
 A project of validators that doesn’t reference `Magicalizer` (e.g. in a [layered solution](packages-and-layers.md#separate-projects))
 adds `FluentValidation` itself, of the same major version.

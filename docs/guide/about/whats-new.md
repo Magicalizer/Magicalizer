@@ -1,5 +1,10 @@
 ﻿# What’s new
 
+## 8.0
+
+Magicalizer 8.0 targets .NET 11, ASP.NET Core 11, and Entity Framework Core 11. The abstraction packages still
+target .NET Standard 2.0. For applications on .NET 10, use Magicalizer 7.x.
+
 ## 7.0
 
 Magicalizer 7.0 is a big revision of the library: the HTTP API became strict and predictable, the controllers became

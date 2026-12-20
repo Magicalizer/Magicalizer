@@ -37,7 +37,7 @@ flowchart BT
 
 The abstractions target .NET Standard 2.0 and have no dependencies on ASP.NET Core, Entity Framework Core, or
 FluentValidation, so they don’t pull a framework into the projects of the entities, models, or DTOs. `Magicalizer`
-targets .NET 10 and brings the rest (see [Requirements](requirements.md)).
+targets .NET 11 and brings the rest (see [Requirements](requirements.md)).
 
 A package brings the ones it references, so in a single-project application `Magicalizer` is the only package you add.
 

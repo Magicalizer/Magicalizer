@@ -15,8 +15,8 @@ The entity has the flag:
 
 [!code-csharp[](../../samples/Recipes/Data/Entities/Note.cs)]
 
-And the `DbContext` hides the flagged ones with a named global query filter (the names are new in EF Core 10, they let
-a query switch off one filter and keep the others):
+And the `DbContext` hides the flagged ones with a named global query filter (introduced in EF Core 10). This lets
+a query switch off one filter and keep the others:
 
 [!code-csharp[](../../samples/Recipes/Data/Entities/AppDbContext.cs#SoftDeletion)]
 

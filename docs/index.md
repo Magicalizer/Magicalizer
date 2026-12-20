@@ -6,7 +6,7 @@ plumbing.
 
 ## Quick start
 
-With the .NET 10 SDK installed, create and run a sample API with SQLite and OpenAPI.
+With the .NET 11 SDK installed, create and run a sample API with SQLite and OpenAPI.
 
 ```console
 dotnet new install Magicalizer.Templates
