@@ -1,6 +1,6 @@
 ﻿# Magicalizer
 
-![Magicalizer logotype](https://magicalizer.net/magicalizer_github_icon.png)
+<img src="magicalizer_logo.svg" alt="Magicalizer logo" width="96">
 
 ## Introduction
 
