@@ -663,6 +663,10 @@ public class PhotosController : MagicalizedController<int, Photo, Api.Dto.Photo,
 
 ## Links
 
+Website: https://magicalizer.net/
+
+Documentation: https://docs.magicalizer.net/
+
 Author: https://sikorsky.pro/
 
 ## License

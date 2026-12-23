@@ -15,6 +15,15 @@ a real database. Each test class covers one area, and the test names say what is
 dotnet test Magicalizer.slnx
 ```
 
+One project or one class:
+
+```
+dotnet test --project tests/Magicalizer.UnitTests
+dotnet test --project tests/Magicalizer.IntegrationTests --filter-class "*CrudTests"
+```
+
+The tests are run by Microsoft Testing Platform, it's turned on in `global.json` in the root folder.
+
 Each test class of the integration tests starts its own host with its own SQLite database in the temporary folder, so
 the classes run in parallel and leave nothing behind. The test users are set by the headers (see
 `TestAuthenticationHandler`).
@@ -32,8 +41,8 @@ MAGICALIZER_TESTS_SQLSERVER="Server=localhost;User Id=sa;Password=...;TrustServe
 ### Coverage
 
 ```
-dotnet test Magicalizer.slnx --collect:"XPlat Code Coverage"
+dotnet test Magicalizer.slnx --coverlet --coverlet-output-format cobertura
 ```
 
-Each test project writes `coverage.cobertura.xml` to its `TestResults` folder (any report tool can merge them, e.g.
-ReportGenerator).
+Each test project writes its `coverage.cobertura.*.xml` to the `TestResults` folder in the root one (any report tool can
+merge them, e.g. ReportGenerator).
