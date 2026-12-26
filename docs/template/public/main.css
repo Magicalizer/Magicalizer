@@ -44,3 +44,9 @@
 .toc-offcanvas .filter {
   margin: .25rem .25rem .5rem;
 }
+
+/* The white screenshots on the white background: the border of the header, the radius of the search. */
+article img[src*="/screenshots/"] {
+  border: var(--bs-border-width) solid var(--bs-border-color);
+  border-radius: var(--bs-border-radius);
+}

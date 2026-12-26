@@ -44,7 +44,7 @@ MAGICALIZER_TESTS_SQLSERVER="Server=localhost;User Id=sa;Password=...;TrustServe
 The coverage:
 
 ```console
-dotnet test Magicalizer.slnx --collect:"XPlat Code Coverage"
+dotnet test Magicalizer.slnx --coverlet --coverlet-output-format cobertura
 ```
 
 ## The conventions

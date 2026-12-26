@@ -14,6 +14,20 @@ A test project (xUnit v3 here) that references the web application:
 The `Program` class of a web application with the top-level statements is public in .NET 11, so the tests reach it
 without `public partial class Program`.
 
+The tests are run by
+[Microsoft Testing Platform](https://learn.microsoft.com/dotnet/core/testing/unit-testing-with-dotnet-test), the
+test platform xUnit v3 uses. Turn it on for `dotnet test` in the `global.json` file in the root folder of the solution:
+
+```json
+{
+  "test": {
+    "runner": "Microsoft.Testing.Platform"
+  }
+}
+```
+
+Without it, `dotnet test` stops with the “Testing with VSTest target is no longer supported” error.
+
 ## The factory
 
 The factory starts the application with its own SQLite file, so the test classes don’t share the data and can run in
@@ -23,6 +37,8 @@ parallel, and deletes the file afterwards:
 
 - `UseSetting` overrides the connection string of `appsettings.json` before the application reads it.
 - `Pooling=false` closes the connections, so the file can be deleted.
+- `ClearProviders` turns off the log, otherwise it’s mixed with the results of the tests. Remove this line to see what
+  happens in the application when a test fails.
 - The sample creates the database with `EnsureCreated` at the start. An application with migrations calls
   `Database.Migrate()` instead, or the factory does it.
 - `CreateClient(user)` signs the client in by the header of the sample authentication. With a real scheme, replace it in
@@ -45,7 +61,12 @@ dotnet test
 ```
 
 ```text
-Passed!  - Failed:     0, Passed:     3, Skipped:     0, Total:     3, Duration: 1 s - Recipes.Tests.dll (net11.0)
+Test run summary: Passed!
+  total: 3
+  failed: 0
+  succeeded: 3
+  skipped: 0
+  duration: 2s 406ms
 ```
 
 ## Other databases

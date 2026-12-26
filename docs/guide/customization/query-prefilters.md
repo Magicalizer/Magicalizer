@@ -70,7 +70,7 @@ which applies to every query, the related objects included (see [Soft deletion](
 ## The filter
 
 `Apply` also gets the filter of the request, so a prefilter may depend on it: e.g. show the archived products only
-when the request asks for them (`isArchived.equals=true`) and the user may see them.
+when the request asks for them (`isarchived.equals=true`) and the user may see them.
 
 ## See also
 
